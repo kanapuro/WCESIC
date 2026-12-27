@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="wcesic"
+version="${version}"
+displayName="Stay in Character (WCESIC)"
+authors="kanapuro"
+description='''
+Warrior Cats Events: Stay In Character. Adds persistent IC/OOC tags, AFK protection, and WCE clan-colored names in chat, tab and overhead.
+'''
+
+[[mixins]]
+config = "mixins.wcesic.json"
+
+[[dependencies.wcesic]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.wcesic]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.235,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.wcesic]]
+modId="warriorcats_events"
+type="required"
+versionRange="[1.11.0,)"
+ordering="AFTER"
+side="BOTH"

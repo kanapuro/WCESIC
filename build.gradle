@@ -1,0 +1,45 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.146'
+}
+group = 'com.islandterritory'
+version = '1.1.4'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.248'
+    mods {
+        wcesic { sourceSet sourceSets.main }
+    }
+}
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+        metadataSources { artifact() }
+    }
+}
+dependencies {
+    // Pin file versions because the same release number can span multiple loaders.
+    compileOnly 'maven.modrinth:pB9iyPat:k7zJS6Qi' // Warrior Cats Events 1.12.2
+    compileOnly 'maven.modrinth:8BmcQJ2H:Grwn5rUB' // GeckoLib 4.9.3
+}
+processResources {
+    filesMatching('META-INF/neoforge.mods.toml') { expand(version: project.version) }
+}
+jar {
+    archiveFileName = "wcesic-${version}-neoforge-1.21.1.jar"
+    from('LICENSE') { into 'META-INF' }
+}
+
+sourceSets {
+    smoke {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += compileClasspath + sourceSets.main.runtimeClasspath
+    }
+}
+tasks.register('smoke', JavaExec) {
+    dependsOn smokeClasses
+    classpath = sourceSets.smoke.runtimeClasspath
+    mainClass = 'com.islandterritory.rpstatus.StatusSmoke'
+}
+check.dependsOn smoke

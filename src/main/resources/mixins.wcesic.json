@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.islandterritory.rpstatus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ChatTypeNameMixin", "WceThirstMixin", "WceThirstEffectMixin"],
+  "client": ["WceNameplateMixin", "EntityRendererMixin", "KeyboardHandlerMixin"],
+  "injectors": {"defaultRequire": 1}
+}
