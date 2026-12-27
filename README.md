@@ -1,7 +1,3 @@
-> **Archived, no longer maintained**
->
-> i'm keeping this mod here for historical purposes only. everything below is old, including the compatibility notes. i haven't tested it on the latest game patches.
-
 # Stay in Character
 
 WCESIC is my add-on for [Warrior Cats Events](https://modrinth.com/mod/warrior-cats-events) by Klyonstar / Snowstar. It puts a player's roleplay status above their cat morph and beside their chat name. Clan colors also appear in chat, on nameplates and in the player list.
