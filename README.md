@@ -1,6 +1,6 @@
 # Stay in Character
 
-WCESIC puts a player's roleplay status above their Warrior Cats Events morph and beside their chat name. Clan colors also appear in chat, on nameplates and in the player list.
+WCESIC is my add-on for [Warrior Cats Events](https://modrinth.com/mod/warrior-cats-events) by Klyonstar / Snowstar. It puts a player's roleplay status above their cat morph and beside their chat name. Clan colors also appear in chat, on nameplates and in the player list.
 
 ## History
 
